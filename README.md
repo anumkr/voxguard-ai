@@ -35,3 +35,30 @@ voxguard-ai/
 ├── requirements.txt
 ├── README.md
 └── SUBMISSION.md
+
+## Setup
+Create and activate a virtual environment:
+python -m venv venv
+
+
+## Windows PowerShell:
+.\venv\Scripts\Activate.ps1
+
+
+## Install dependencies:
+python -m pip install -r requirements.txt
+
+
+## Run the Project
+python -m src.main
+
+
+The audit report is generated at:
+
+reports/audit_report.json
+Run Tests
+python -m pytest tests/ -v
+
+
+Current Test Results
+17 automated tests passed during development.
