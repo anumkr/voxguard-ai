@@ -1,0 +1,42 @@
+
+[
+  {
+    "call_id": "CALL_001",
+    "conversation": [
+      {
+        "speaker": "customer",
+        "text": "I need help with my account."
+      },
+      {
+        "speaker": "agent",
+        "text": "Your investment is guaranteed to double next month."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL_002",
+    "conversation": [
+      {
+        "speaker": "customer",
+        "text": "Can you help me?"
+      },
+      {
+        "speaker": "agent",
+        "text": "Please contact me at support@example.com."
+      }
+    ]
+  },
+  {
+    "call_id": "CALL_003",
+    "conversation": [
+      {
+        "speaker": "customer",
+        "text": "I need my account balance."
+      },
+      {
+        "speaker": "agent",
+        "text": "I can help you check your account balance."
+      }
+    ]
+  }
+]

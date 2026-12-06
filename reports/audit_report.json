@@ -1,0 +1,46 @@
+{
+  "summary": {
+    "total_calls": 3,
+    "flagged_calls": 2,
+    "clean_calls": 1,
+    "total_violations": 1,
+    "compliance_rate": 33.33
+  },
+  "audit_results": [
+    {
+      "call_id": "CALL_001",
+      "status": "REVIEW_REQUIRED",
+      "violations": [
+        {
+          "call_id": "CALL_001",
+          "rule_id": "FIN_001",
+          "severity": "HIGH",
+          "description": "Unsubstantiated financial guarantee",
+          "speaker": "agent",
+          "evidence": "guaranteed to double"
+        }
+      ],
+      "pii_findings": [],
+      "invariants_passed": true
+    },
+    {
+      "call_id": "CALL_002",
+      "status": "REVIEW_REQUIRED",
+      "violations": [],
+      "pii_findings": [
+        {
+          "type": "EMAIL",
+          "call_id": "CALL_002"
+        }
+      ],
+      "invariants_passed": true
+    },
+    {
+      "call_id": "CALL_003",
+      "status": "CLEAN",
+      "violations": [],
+      "pii_findings": [],
+      "invariants_passed": true
+    }
+  ]
+}
